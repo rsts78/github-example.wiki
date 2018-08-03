@@ -6,4 +6,4 @@
 
 ***
 
-Ok!
+-> [Check More](https://github.com/rsts78/github-example/wiki/2nd-wiki-page)
